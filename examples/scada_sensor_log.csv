@@ -1,0 +1,5 @@
+timestamp,asset_id,source_kind,valve_id,valve_state,loto_state,vibration_mm_s,pressure_bar,temperature_c,note
+2026-12-30T05:40:00,P-104,sensor_log,V-12,OPEN,REMOVED,2.1,4.0,48,nominal running indication
+2026-12-30T05:41:00,C-201,sensor_log,V-7,CLOSED,APPLIED,3.1,12.6,96,discharge pressure high
+2026-12-30T05:42:00,T-310,sensor_log,V-3,CLOSED,,1.3,2.1,31,stable
+2026-12-30T05:43:00,,sensor_log,,,,1.0,,,row with no asset tag

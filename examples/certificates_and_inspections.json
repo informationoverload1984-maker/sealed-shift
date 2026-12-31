@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "record_id": "CAL-P-104",
+      "asset_id": "P-104",
+      "source_kind": "calibration",
+      "timestamp": "2026-12-30T06:00:00",
+      "calibration_expires": "2026-11-01",
+      "note": "vibration probe certificate expired"
+    },
+    {
+      "record_id": "INS-C-201",
+      "asset_id": "C-201",
+      "source_kind": "inspection",
+      "timestamp": "2026-12-30T06:00:00",
+      "inspection_due": "2026-12-01",
+      "calibration_expires": "2027-03-01",
+      "note": "safety inspection overdue"
+    },
+    {
+      "record_id": "CAL-T-310",
+      "asset_id": "T-310",
+      "source_kind": "calibration",
+      "timestamp": "2026-12-30T06:00:00",
+      "calibration_expires": "2027-06-01",
+      "inspection_due": "2027-02-01",
+      "note": "calibration and inspection in date"
+    }
+  ]
+}

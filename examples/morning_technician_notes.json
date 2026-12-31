@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "record_id": "TN-1",
+      "asset_id": "P-104",
+      "source_kind": "technician_note",
+      "timestamp": "2026-12-30T07:15:00",
+      "author": "J. Patel",
+      "claimed_status": "ready for restart",
+      "note": "ready for restart"
+    },
+    {
+      "record_id": "TN-2",
+      "asset_id": "C-201",
+      "source_kind": "technician_note",
+      "timestamp": "2026-12-30T07:20:00",
+      "author": "J. Patel",
+      "note": "seal check incomplete, keep isolated"
+    },
+    {
+      "record_id": "TN-3",
+      "asset_id": "T-310",
+      "source_kind": "technician_note",
+      "timestamp": "2026-12-30T07:25:00",
+      "author": "J. Patel",
+      "claimed_status": "standby",
+      "note": "standby, readings stable"
+    }
+  ]
+}

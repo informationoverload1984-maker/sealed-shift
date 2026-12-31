@@ -1,0 +1,5 @@
+# Synthetic shift handover log for the Sealed Shift demo. All data is fictional.
+SHIFT HANDOVER | Night shift | 2026-12-29 22:10 | Operator: A. Khan
+P-104 | valve V-12 LOCKED OUT | LOTO APPLIED | vibration 9.4 mm/s | pressure 4.1 bar | temperature 46 C | note: bearing noisy, do not restart
+C-201 | valve V-7 CLOSED | LOTO APPLIED | pressure 8.2 bar | temperature 71 C | vibration 3.0 mm/s | note: isolated for seal check
+T-310 | valve V-3 CLOSED | vibration 1.2 mm/s | pressure 2.0 bar | temperature 30 C | note: standby, readings stable
